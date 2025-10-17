@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio website</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">Port<span>Folio</a>
+        <i class="bx bx-menu" id="menu-icon"></i>
+        <nav class="navbar">
+            <a href="#accueil">Accueil</a>
+            <a href="#a-propos"> À propos</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section class="accueil" id="accueil">
+        <div class="accueil-content">
+            <div class="accueil-img">
+                <img src="assets/photo.JPG" alt="photo portfolio"  width="300" height="200">
+            </div>
+            <h1>Meski <span> abdelilah </span></h1>
+            <h2>Développeur <span> Full Stack </span> Designer UI/UX</h2>
+            <p>Étudiant passionné par le développement web et la création d'expériences utilisateur exceptionnelles</p>
+            <div class="social-icons">
+                <a href="https://github.com/meskiabdelilah" target="_blank">
+                    <i class="bx bxl-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/feed/" target="_blank">
+                    <i class="bx bxl-linkedin-square"></i>
+                </a>
+                <a href="mailto:meskiabdelilah10@gmail.com" target="_blank">
+                    <i class='bx bx-envelope icon'></i>
+                </a>
+                <a href="cv.pdf" target="_blank">
+                    <i class='bx bx-file'></i>
+                </a>
+            </div>
+        </div>
+
+    </section>
+    <section class="a-propos" id="a-propos">
+        <div class="a-propos-content">
+            <h2>Sur <span> Moi </span></h2>
+            <p> Je suis Meski Abdelilah , un jeune développeur web en formation, passionné par la création de sites
+                modernes et bien structurés.
+                J'aime apprendre de nouvelles technologies et relever des défis techniques.
+                Mon objectif est de développer mes compétences en front-end et d'évoluer dans le monde du développement
+                web professionnel.</p>
+        </div>
+        <div class="a-propos-competences">
+            <h2 class="heading"><span>S</span>kills</h2>
+            <div class="skills">
+                <p>HTML</p>
+                <div class="bar">
+                    <div class="niveau" style="--value: 70%"></div>
+                </div>
+                <p>CSS</p>
+                <div class="bar">
+                    <div class="niveau" style="--value: 50%"></div>
+                </div>
+                <p>JS</p>
+                <div class="bar">
+                    <div class="niveau" style="--value: 35%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="projects" id="projects">
+        <h2 class="heading">Projects</h2>
+        <div class="projects-box">
+            <div class="projects-card">
+                <img src="assets/photo1.jpg" alt="Voir mes projets"  width="300" height="200">
+                <h3>Project 1</h3>
+                <p>Création d'un site web moderne et responsive pour un restaurant local.
+                    Le site présente le menu, les offres spéciales et permet aux clients de réserver une table en ligne.
+                    L'objectif du projet est d'améliorer la visibilité du restaurant et de faciliter la communication
+                    avec les clients</p>
+                <a href="#" class="btn">réviser le projet</a>
+            </div>
+            <div class="projects-card">
+                <img src="assets/photo1.jpg" alt="Voir mes projets 2"  width="300" height="200">
+                <h3>Project 2</h3>
+                <p>Création d'un site web moderne et responsive pour un restaurant local.
+                    Le site présente le menu, les offres spéciales et permet aux clients de réserver une table en ligne.
+                    L'objectif du projet est d'améliorer la visibilité du restaurant et de faciliter la communication
+                    avec les clients</p>
+                <a href="#" class="btn">réviser le projet</a>
+
+            </div>
+            <div class="projects-card">
+                <img src="assets/photo1.jpg" alt="Voir mes projets 3" width="300" height="200">
+                <h3>Project 3</h3>
+                <p>Création d'un site web moderne et responsive pour un restaurant local.
+                    Le site présente le menu, les offres spéciales et permet aux clients de réserver une table en ligne.
+                    L'objectif du projet est d'améliorer la visibilité du restaurant et de faciliter la communication
+                    avec les clients</p>
+                <a href="#" class="btn">réviser le projet</a>
+
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <form action="#">
+            <div class="input-group">
+                <div class="input-box">
+                    <input type="text" placeholder="Nom complet">
+                    <input type="email" placeholder="Email">
+                </div>
+                <div class="input-box">
+                    <input type="number" placeholder="Numéro de Téléphone">
+                    <input type="text" placeholder="Sujet">
+                </div>
+            </div>
+            <div class="input-group-2">
+                <textarea name="" id="" placeholder="Votre Message"></textarea>
+                <input type="submit" value="envoyer un message" class="btn">
+            </div>
+        </form>
+    </section>
+    <footer>
+        <div class="footer">
+            <p>© 2025 Abdelilah Meski. Tous droits réservés. </p><br>
+            <P>Fait avec ❤️ et Youdev</P>
+        </div>
+    </footer>
+</body>
+
+</html>
