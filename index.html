@@ -11,7 +11,7 @@
 
 <body>
     <header class="header">
-        <a href="index.html" class="logo">Port<span>Folio</a>
+        <a href="index.html" class="logo">Port<span>Folio</span></a>
         <i class="bx bx-menu" id="menu-icon"></i>
         <nav class="navbar">
             <a href="#accueil">Accueil</a>
@@ -130,6 +130,15 @@
             <P>Fait avec ❤️ et Youdev</P>
         </div>
     </footer>
+    <script>
+        let menuIcon = document.querySelector('#menu-icon');
+        let navbar = document.querySelector('.navbar');
+
+        menuIcon.onclick = () => {
+            menuIcon.classList.toggle('bx-x')
+            navbar.classList.toggle('active');
+        }
+    </script>
 </body>
 
 </html>

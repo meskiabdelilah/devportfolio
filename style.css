@@ -16,7 +16,6 @@
 html {
     font-size: 60%;
     overflow-x: hidden;
-    scroll-behavior: smooth;
 }
 
 body {
@@ -63,9 +62,9 @@ span {
 }
 
 .navbar a {
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     color: var(--text-color);
-    margin-left: 1.2rem;
+    margin-left: 4rem;
     font-weight: 500;
     transition: 0.3s ease-in-out;
     border-bottom: 3px solid transparent;
@@ -178,6 +177,8 @@ section {
     border-radius: 3rem;
     padding: 20px;
     font-size: 3rem;
+    justify-content: center;
+    align-items: center;
 }
 
 .bar {
@@ -218,11 +219,6 @@ section {
     font-size: 30px;
     margin: 10px 0;
     padding: 8px;
-}
-
-.a-propos-competences {
-    justify-content: center;
-    align-items: center;
 }
 
 .projects-box {
@@ -281,7 +277,7 @@ section {
     color: var(--bg-color)
 }
 
-.btn:hover {    
+.btn:hover {
     transform: scale(1.1) translateY(-1px);
     box-shadow: 0 0 25px var(--main-color),
         0 0 50px var(--main-color),
@@ -333,5 +329,50 @@ section {
 .footer {
     justify-content: center;
     text-align: center;
+    font-size: 15px;
     background-color: var(--second-bg-color);
+}
+
+@media(max-width: 1285px) {
+    #menu-icon {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 50%;
+        padding: 1rem 3rem;
+        background-color: rgba(0, 0, 0, 0.8);
+        border-bottom-left-radius: 2rem;
+        border-left: 2px solid var(--main-color);
+        border-bottom: 2px solid var(--main-color);
+    }
+
+    .navbar a {
+        display: block;
+        font-size: 2rem;
+        margin: 3rem 0;
+        color: var(--text-color);
+    }
+
+    .navbar.active {
+        display: block;
+
+    }
+
+    .accueil-img img {
+        width: 56vw;
+    }
+
+    .a-propos {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact form {
+        flex-direction: column;
+    }
 }
